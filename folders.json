@@ -1,0 +1,51 @@
+[
+  {
+    "id": "f1",
+    "name": "Class Bonding",
+    "description": "Special weekend hangouts, group study sessions, and casual class bonding.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-06-12"
+  },
+  {
+    "id": "f2",
+    "name": "Intramurals 2026",
+    "description": "Sportsfest competitions, cheer dance battles, and athletic highlights.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-05-28"
+  },
+  {
+    "id": "f3",
+    "name": "Foundation Day",
+    "description": "School anniversary festival, booths, stage performances, and evening concerts.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-05-10"
+  },
+  {
+    "id": "f4",
+    "name": "Recognition Day",
+    "description": "Academic honors, award ceremonies, and celebrating class excellence.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-04-30"
+  },
+  {
+    "id": "f5",
+    "name": "Classroom Activities",
+    "description": "Laboratory experiments, group presentations, and daily classroom laughter.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "f6",
+    "name": "Christmas Party",
+    "description": "Year-end Secret Santa exchanges, holiday feast, and gift giving.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": "f7",
+    "name": "Random Memories",
+    "description": "Unfiltered candids, funny behind-the-scenes, and spontaneous snapshots.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80",
+    "createdAt": "2026-02-01"
+  }
+]
