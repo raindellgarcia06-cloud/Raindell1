@@ -1,0 +1,180 @@
+{
+  "app": "Hestia Batch 2026–2027",
+  "exportedAt": "2026-07-28T15:14:56.161Z",
+  "exportedBy": "Super Administrator",
+  "settings": {
+    "websiteTitle": "Hestia Batch 2026–2027",
+    "homepageTagline": "WELCOME TO",
+    "homepageHeadline": "Hestia Batch 2026–2027",
+    "homepageSubtitle": "A collection of our unforgettable moments, memories, and milestones.",
+    "heroCoverUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80",
+    "logoBadgeLetter": "H",
+    "aboutTitle": "About Hestia Batch 2026–2027",
+    "aboutContent": "Hestia Batch 2026–2027 represents a vibrant community of students bound by shared learning, triumphs, and lifelong friendships. This digital gallery serves as a permanent home for our class memories—from academic milestones to quiet everyday moments in our classroom.",
+    "contactEmail": "hestia2026.2027@school.edu",
+    "contactPhone": "+1 (555) 019-2026",
+    "footerText": "© 2026–2027 Hestia Batch. All memories, one home.",
+    "facebookUrl": "https://facebook.com",
+    "instagramUrl": "https://instagram.com",
+    "tiktokUrl": "https://tiktok.com"
+  },
+  "folders": [
+    {
+      "id": "f1",
+      "name": "Class Bonding",
+      "description": "Special weekend hangouts, group study sessions, and casual class bonding.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-06-12"
+    },
+    {
+      "id": "f2",
+      "name": "Intramurals 2026",
+      "description": "Sportsfest competitions, cheer dance battles, and athletic highlights.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-05-28"
+    },
+    {
+      "id": "f3",
+      "name": "Foundation Day",
+      "description": "School anniversary festival, booths, stage performances, and evening concerts.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-05-10"
+    },
+    {
+      "id": "f4",
+      "name": "Recognition Day",
+      "description": "Academic honors, award ceremonies, and celebrating class excellence.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-04-30"
+    },
+    {
+      "id": "f5",
+      "name": "Classroom Activities",
+      "description": "Laboratory experiments, group presentations, and daily classroom laughter.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-03-15"
+    },
+    {
+      "id": "f6",
+      "name": "Christmas Party",
+      "description": "Year-end Secret Santa exchanges, holiday feast, and gift giving.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "f7",
+      "name": "Random Memories",
+      "description": "Unfiltered candids, funny behind-the-scenes, and spontaneous snapshots.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80",
+      "createdAt": "2026-02-01"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "title": "Class Bonding Outdoor Picnic",
+      "description": "A sunny afternoon gathering at the campus park with all section members.",
+      "mediaType": "image",
+      "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
+      "folderId": "f1",
+      "folderName": "Class Bonding",
+      "uploadDate": "2026-06-12",
+      "isPublished": true,
+      "fileSize": 2450000
+    },
+    {
+      "id": "m2",
+      "title": "Intramurals 2026 Championship Match",
+      "description": "Highlights from our class volleyball team clinching the gold medal.",
+      "mediaType": "video",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=800&q=80",
+      "folderId": "f2",
+      "folderName": "Intramurals 2026",
+      "uploadDate": "2026-05-28",
+      "isPublished": true,
+      "fileSize": 15400000
+    },
+    {
+      "id": "m3",
+      "title": "Foundation Day Night Concert",
+      "description": "Confetti and live musical performances celebrating our school 50th foundation year.",
+      "mediaType": "video",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "folderId": "f3",
+      "folderName": "Foundation Day",
+      "uploadDate": "2026-05-10",
+      "isPublished": true,
+      "fileSize": 18200000
+    },
+    {
+      "id": "m4",
+      "title": "Recognition Day Honor Roll",
+      "description": "Class batch awardees standing together on stage receiving academic honors.",
+      "mediaType": "image",
+      "url": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+      "folderId": "f4",
+      "folderName": "Recognition Day",
+      "uploadDate": "2026-04-30",
+      "isPublished": true,
+      "fileSize": 3100000
+    },
+    {
+      "id": "m5",
+      "title": "Evening Lantern Gathering",
+      "description": "Evening dinner party under warm festoon lights sharing stories after exams.",
+      "mediaType": "video",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80",
+      "folderId": "f1",
+      "folderName": "Class Bonding",
+      "uploadDate": "2026-04-15",
+      "isPublished": true,
+      "fileSize": 12100000
+    },
+    {
+      "id": "m6",
+      "title": "Mountain Retreat Sunset View",
+      "description": "Class field trip nature hike panoramic views overlooking the horizon.",
+      "mediaType": "image",
+      "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+      "folderId": "f7",
+      "folderName": "Random Memories",
+      "uploadDate": "2026-03-22",
+      "isPublished": true,
+      "fileSize": 4200000
+    },
+    {
+      "id": "m7",
+      "title": "Beach Sunset Team Building",
+      "description": "Standing side by side along the shore watching the sunset after sports week.",
+      "mediaType": "video",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      "folderId": "f2",
+      "folderName": "Intramurals 2026",
+      "uploadDate": "2026-03-10",
+      "isPublished": true,
+      "fileSize": 14800000
+    },
+    {
+      "id": "m8",
+      "title": "Sunny Campus Courtyard",
+      "description": "Midday group photo outside the main academic hall.",
+      "mediaType": "image",
+      "url": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80",
+      "folderId": "f5",
+      "folderName": "Classroom Activities",
+      "uploadDate": "2026-02-14",
+      "isPublished": true,
+      "fileSize": 2800000
+    }
+  ],
+  "stats": {
+    "totalFolders": 7,
+    "totalMedia": 8,
+    "totalPhotos": 4,
+    "totalVideos": 4
+  }
+}
